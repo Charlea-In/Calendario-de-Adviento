@@ -146,7 +146,7 @@ window.datosCalendario = {
       "dia": 16,
       "titulo": "A toda velocidad",
       "objetoFisico": "",
-      "descripcion": "Uno de los días más divertidos que hemos vivido fue cuando fuimos a Huayúa y nos subimos a las cuadrimotos. Lo disfrutamos muchísimo y guardo ese día entre mis recuerdos más lindos contigo.",
+      "descripcion": "Uno de los días más divertidos que hemos vivido fue cuando fuimos a Juayúa y nos subimos a las cuadrimotos. Lo disfrutamos muchísimo y guardo ese día entre mis recuerdos más lindos contigo.",
       "foto": "recuerdos/fotos/dia16.jpg",
       "tieneDulce": false,
       "notaFisica": ""

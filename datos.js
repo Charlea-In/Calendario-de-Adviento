@@ -36,12 +36,12 @@ window.datosCalendario = {
     },
     {
       "dia": 4,
-      "titulo": "Nuestro primer viaje juntos",
-      "objetoFisico": "¿Lo recuerdas?",
-      "descripcion": "Aquel trayecto que hicimos juntos: una salida inolvidable, sobre todo por lo que había pasado días atrás.",
+      "titulo": "Trivia",
+      "objetoFisico": "Sorpresa (después de responder)",
+      "descripcion": "Este día no hay objeto ni recuerdo específico, pero podrías responder esta pregunta: ¿Cuál es esa comida, que siempre que no sabemos que comer, es la perfecta para cualquier tiempo?",
       "foto": "recuerdos/fotos/dia4.jpg",
-      "tieneDulce": false,
-      "notaFisica": "El primero de muchos viajes."
+      "tieneDulce": true,
+      "notaFisica": "Lo encontré!!!!!"
     },
     {
       "dia": 5,

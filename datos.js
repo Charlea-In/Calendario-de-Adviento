@@ -54,12 +54,12 @@ window.datosCalendario = {
     },
     {
       "dia": 6,
-      "titulo": "Trivia",
-      "objetoFisico": "Sorpresa (después de responder)",
-      "descripcion": "Este día no hay objeto ni recuerdo específico, pero podrías responder esta pregunta: ¿qué día empezamos a ser novios?",
+      "titulo": "Nuestro primer viaje",
+      "objetoFisico": "Una vista al pasado",
+      "descripcion": "Este día apesar de todo lo que habia pasado en nuestra vida, disfrutamos mucho al lado de nuestros amigos",
       "foto": "recuerdos/fotos/dia6.jpg",
-      "tieneDulce": true,
-      "notaFisica": "Hay un detalle físico, pero tienes que responder antes."
+      "tieneDulce": false,
+      "notaFisica": "Este día, fue el primero de muchos viajes"
     },
     {
       "dia": 7,
